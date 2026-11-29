@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-11-29T02:57:19Z",
+ "scanned_at": "2026-11-29T08:31:58Z",
  "tournaments": 5,
  "leagues_available": 172,
  "leagues_scanned": [
-  "India · I-League",
-  "USA · NFL",
-  "USA · NCAA Women, Regular Season",
-  "USA · MLS",
-  "Iran · Pro League"
+  "Uruguay · LUB",
+  "Argentina · Liga Femenina, Women",
+  "Venezuela · Copa Venezuela",
+  "Mexico · LNBP",
+  "USA · NCAA, Regular Season"
  ],
- "stake_fixtures": 26,
- "both_books": 15,
- "markets_compared": 365,
+ "stake_fixtures": 46,
+ "both_books": 22,
+ "markets_compared": 278,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 345,
-  "offline_priced": 20,
+  "stale_compared": 278,
+  "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 73,
+ "requests_left_this_month": 71,
  "errors": [],
  "month": {
   "flagged": 25,

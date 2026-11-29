@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-11-28T20:50:46Z",
+ "scanned_at": "2026-11-29T02:57:19Z",
  "tournaments": 5,
  "leagues_available": 172,
  "leagues_scanned": [
-  "USA · NCAA, Regular Season",
-  "ITF Women · Funchal",
-  "Qatar · Stars League",
-  "Sweden · SHL",
-  "Argentina · LNB"
+  "India · I-League",
+  "USA · NFL",
+  "USA · NCAA Women, Regular Season",
+  "USA · MLS",
+  "Iran · Pro League"
  ],
- "stake_fixtures": 23,
- "both_books": 20,
- "markets_compared": 231,
+ "stake_fixtures": 26,
+ "both_books": 15,
+ "markets_compared": 365,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 205,
-  "offline_priced": 26,
+  "stale_compared": 345,
+  "offline_priced": 20,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,13 +29,13 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 75,
+ "requests_left_this_month": 73,
  "errors": [],
  "month": {
   "flagged": 25,
-  "closed": 24,
+  "closed": 25,
   "avg_ev": 0.0498,
-  "avg_clv": 0.0514,
-  "beat_close": 22
+  "avg_clv": 0.0506,
+  "beat_close": 23
  }
 }

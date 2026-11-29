@@ -1,21 +1,21 @@
 {
  "status": "ok",
- "scanned_at": "2026-11-29T08:31:58Z",
+ "scanned_at": "2026-11-29T21:14:39Z",
  "tournaments": 5,
  "leagues_available": 172,
  "leagues_scanned": [
-  "Uruguay · LUB",
-  "Argentina · Liga Femenina, Women",
-  "Venezuela · Copa Venezuela",
-  "Mexico · LNBP",
-  "USA · NCAA, Regular Season"
+  "Switzerland · National League",
+  "Germany · DEL",
+  "Czech Republic · Extraliga",
+  "Sweden · SDHL",
+  "ITF Women · Sao Paulo"
  ],
- "stake_fixtures": 46,
- "both_books": 22,
- "markets_compared": 278,
+ "stake_fixtures": 4,
+ "both_books": 4,
+ "markets_compared": 8,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 278,
+  "stale_compared": 8,
   "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 71,
+ "requests_left_this_month": 69,
  "errors": [],
  "month": {
   "flagged": 25,

@@ -1,23 +1,23 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-01T17:13:14Z",
+ "scanned_at": "2026-12-02T11:42:57Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
-  "Greece · Super League",
-  "Bulgaria · Parva Liga",
-  "Spain · Primera Division Women",
-  "Italy · Primavera 1",
-  "Austria Amateur · Bundesliga, Women"
+  "USA · NCAA, Regular Season",
+  "USA · NBA",
+  "Portugal · Campeonato Nacional, Women",
+  "Antigua and Barbuda · Premier Division",
+  "Italy · Serie C, Group B"
  ],
- "stake_fixtures": 3,
- "both_books": 3,
- "markets_compared": 17,
+ "stake_fixtures": 70,
+ "both_books": 35,
+ "markets_compared": 380,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 14,
-  "offline_priced": 3,
-  "self_priced": 0,
+  "stale_compared": 378,
+  "offline_priced": 0,
+  "self_priced": 2,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 246,
+ "requests_left_this_month": 243,
  "errors": [],
  "month": {
   "flagged": 0,

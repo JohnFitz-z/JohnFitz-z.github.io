@@ -1,23 +1,23 @@
 {
- "started_at": "2026-12-04T01:54:28Z",
+ "started_at": "2026-12-04T08:55:04Z",
  "errors": [],
  "tournaments": 5,
- "stake_fixtures": 34,
- "pinnacle_fixtures": 33,
- "compared": 987,
+ "stake_fixtures": 28,
+ "pinnacle_fixtures": 28,
+ "compared": 510,
  "detectors": {
-  "stale_compared": 734,
-  "offline_priced": 253,
-  "self_priced": 0,
+  "stale_compared": 389,
+  "offline_priced": 104,
+  "self_priced": 17,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
-  "fit_implausible": 0,
+  "fit_implausible": 1,
   "book_mismatch": 0
  },
  "errors_found": 0,
  "new": 0,
  "alerts": 0,
- "requests_left": 238,
- "finished_at": "2026-12-04T01:54:31Z"
+ "requests_left": 235,
+ "finished_at": "2026-12-04T08:55:08Z"
 }

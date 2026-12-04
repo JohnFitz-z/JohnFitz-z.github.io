@@ -1,27 +1,27 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-04T01:54:28Z",
+ "scanned_at": "2026-12-04T08:55:04Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
-  "UTR Women · UTR PTT Barcelona Women 01",
-  "Brazil · Brasileiro Serie A",
-  "Spain · LaLiga 2",
-  "Argentina · Primera LPF",
-  "Italy · Serie A"
+  "Slovenia · PrvaLiga",
+  "Sweden · Allsvenskan",
+  "France · Ligue 2",
+  "Netherlands · Eerste Divisie",
+  "USA · NHL"
  ],
- "stake_fixtures": 34,
- "both_books": 31,
- "markets_compared": 987,
+ "stake_fixtures": 28,
+ "both_books": 27,
+ "markets_compared": 510,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 734,
-  "offline_priced": 253,
-  "self_priced": 0,
+  "stale_compared": 389,
+  "offline_priced": 104,
+  "self_priced": 17,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
-  "fit_implausible": 0,
+  "fit_implausible": 1,
   "book_mismatch": 0
  },
  "by_type": {
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 238,
+ "requests_left_this_month": 235,
  "errors": [],
  "month": {
   "flagged": 0,

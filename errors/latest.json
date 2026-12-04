@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-03T15:47:24Z",
+ "scanned_at": "2026-12-04T01:54:28Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
-  "Bulgaria · BBL",
-  "Challenger · ATP Challenger Playford City, Australia Men Doubles",
-  "UTR Men · UTR PTT Gyor Men 03",
-  "Challenger · ATP Challenger San Salvador, El Salvador Men Doubles",
-  "UTR Men · UTR PTT Barcelona Men 01"
+  "UTR Women · UTR PTT Barcelona Women 01",
+  "Brazil · Brasileiro Serie A",
+  "Spain · LaLiga 2",
+  "Argentina · Primera LPF",
+  "Italy · Serie A"
  ],
- "stake_fixtures": 0,
- "both_books": 0,
- "markets_compared": 0,
+ "stake_fixtures": 34,
+ "both_books": 31,
+ "markets_compared": 987,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 0,
-  "offline_priced": 0,
+  "stale_compared": 734,
+  "offline_priced": 253,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 240,
+ "requests_left_this_month": 238,
  "errors": [],
  "month": {
   "flagged": 0,

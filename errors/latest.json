@@ -1,27 +1,27 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-05T03:31:53Z",
+ "scanned_at": "2026-12-05T08:54:28Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
-  "Croatia · HNL",
   "England · Premier League",
-  "Denmark · Superliga",
-  "Turkiye · Super Lig",
-  "Cyprus · 1st Division"
+  "Poland · Ekstraklasa",
+  "Poland · 1. Liga",
+  "Germany Amateur · Women Bundesliga",
+  "Hungary · NB II"
  ],
- "stake_fixtures": 45,
- "both_books": 45,
- "markets_compared": 1236,
+ "stake_fixtures": 30,
+ "both_books": 30,
+ "markets_compared": 876,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 938,
-  "offline_priced": 298,
+  "stale_compared": 656,
+  "offline_priced": 220,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
-  "fit_implausible": 1,
+  "fit_implausible": 0,
   "book_mismatch": 0
  },
  "by_type": {
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 231,
+ "requests_left_this_month": 229,
  "errors": [
   {
    "fixture_id": "id1000001772221468",
@@ -49,14 +49,14 @@
    "stake_price": 2.14,
    "type": "stale",
    "why": "Stake pays more than Pinnacle's fair price for the same bet.",
-   "ev": 0.0601,
-   "fair_prob": 0.4954,
-   "fair_odds": 2.019,
-   "take_at": 2.05,
+   "ev": 0.0403,
+   "fair_prob": 0.4861,
+   "fair_odds": 2.057,
+   "take_at": 2.09,
    "units": 1.0,
-   "pinnacle_price": 1.925,
-   "pinnacle_margin": 0.048,
-   "pinnacle_limit": 608.0
+   "pinnacle_price": 1.961,
+   "pinnacle_margin": 0.047,
+   "pinnacle_limit": 780.0
   }
  ],
  "month": {

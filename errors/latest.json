@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-05T21:14:12Z",
+ "scanned_at": "2026-12-06T03:08:07Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
-  "USA · NBA",
-  "Bulgaria · Parva Liga",
-  "USA · NCAA Women, Regular Season",
-  "Romania · Superliga",
-  "Italy · Serie C, Group A"
+  "Italy · Serie C, Group A",
+  "Italy · Serie C, Group B",
+  "Costa Rica · Primera Division",
+  "USA · NFL",
+  "Portugal · U23 Liga Next Gen"
  ],
- "stake_fixtures": 34,
- "both_books": 18,
- "markets_compared": 376,
+ "stake_fixtures": 39,
+ "both_books": 24,
+ "markets_compared": 525,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 245,
-  "offline_priced": 131,
+  "stale_compared": 421,
+  "offline_priced": 104,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -25,40 +25,12 @@
   "book_mismatch": 0
  },
  "by_type": {
-  "stale": 1,
+  "stale": 0,
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 226,
- "errors": [
-  {
-   "fixture_id": "id1002655473293408",
-   "tournament_id": 26554,
-   "sport": "soccer",
-   "league": "Serie C, Group A",
-   "country": "Italy",
-   "start_time": "2026-12-06T13:30:00Z",
-   "stake_link": "https://stake.com/sports/e/e/e-e/1796563800000-ac-trento-ac-renate",
-   "home": "AC Trento",
-   "away": "AC Renate",
-   "id": "id1002655473293408:104:104",
-   "market_id": "104",
-   "outcome_id": "104",
-   "market": "Both Teams To Score",
-   "outcome": "Yes",
-   "stake_price": 1.78,
-   "type": "stale",
-   "why": "Stake pays more than Pinnacle's fair price for the same bet.",
-   "ev": 0.0467,
-   "fair_prob": 0.588,
-   "fair_odds": 1.701,
-   "take_at": 1.73,
-   "units": 1.0,
-   "pinnacle_price": 1.625,
-   "pinnacle_margin": 0.0598,
-   "pinnacle_limit": 80.0
-  }
- ],
+ "requests_left_this_month": 223,
+ "errors": [],
  "month": {
   "flagged": 5,
   "closed": 4,

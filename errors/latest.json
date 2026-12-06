@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-06T03:08:07Z",
+ "scanned_at": "2026-12-06T08:40:40Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
   "Italy · Serie C, Group A",
-  "Italy · Serie C, Group B",
-  "Costa Rica · Primera Division",
-  "USA · NFL",
-  "Portugal · U23 Liga Next Gen"
+  "USA · NCAA, Regular Season",
+  "USA · MLS",
+  "Russia · VHL",
+  "Brazil · Brasileiro Serie A"
  ],
- "stake_fixtures": 39,
- "both_books": 24,
- "markets_compared": 525,
+ "stake_fixtures": 45,
+ "both_books": 35,
+ "markets_compared": 523,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 421,
-  "offline_priced": 104,
+  "stale_compared": 422,
+  "offline_priced": 101,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 223,
+ "requests_left_this_month": 221,
  "errors": [],
  "month": {
   "flagged": 5,

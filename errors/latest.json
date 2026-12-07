@@ -1,23 +1,23 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-06T21:11:41Z",
+ "scanned_at": "2026-12-07T03:17:02Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
-  "Italy · Serie A",
-  "Spain · LaLiga 2",
-  "Argentina · Primera LPF",
-  "USA · NCAA, Regular Season",
-  "USA · NHL"
+  "Netherlands · Eerste Divisie",
+  "Sweden · Allsvenskan",
+  "France · Ligue 2",
+  "Slovenia · PrvaLiga",
+  "USA · NCAA, Regular Season"
  ],
- "stake_fixtures": 40,
- "both_books": 32,
- "markets_compared": 743,
+ "stake_fixtures": 25,
+ "both_books": 12,
+ "markets_compared": 176,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 594,
-  "offline_priced": 149,
-  "self_priced": 0,
+  "stale_compared": 122,
+  "offline_priced": 50,
+  "self_priced": 4,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
@@ -25,45 +25,17 @@
   "book_mismatch": 0
  },
  "by_type": {
-  "stale": 1,
+  "stale": 0,
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 219,
- "errors": [
-  {
-   "fixture_id": "id1100064873214028",
-   "tournament_id": 648,
-   "sport": "basketball",
-   "league": "NCAA, Regular Season",
-   "country": "USA",
-   "start_time": "2026-12-06T22:00:00Z",
-   "stake_link": "https://stake.com/sports/e/e/e-e/1796594400000-missouri-tigers-kansas-jayhawks",
-   "home": "Missouri Tigers",
-   "away": "Kansas Jayhawks",
-   "id": "id1100064873214028:111570:111571",
-   "market_id": "111570",
-   "outcome_id": "111571",
-   "market": "Over Under Team 2 (incl. overtime)",
-   "outcome": "Under",
-   "stake_price": 2.16,
-   "type": "stale",
-   "why": "Stake pays more than Pinnacle's fair price for the same bet.",
-   "ev": 0.0506,
-   "fair_prob": 0.4864,
-   "fair_odds": 2.056,
-   "take_at": 2.09,
-   "units": 1.0,
-   "pinnacle_price": 1.934,
-   "pinnacle_margin": 0.0605,
-   "pinnacle_limit": 802.0
-  }
- ],
+ "requests_left_this_month": 217,
+ "errors": [],
  "month": {
   "flagged": 6,
-  "closed": 5,
+  "closed": 6,
   "avg_ev": 0.0558,
-  "avg_clv": 0.0471,
-  "beat_close": 5
+  "avg_clv": 0.0476,
+  "beat_close": 6
  }
 }

@@ -1,27 +1,27 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-07T03:17:02Z",
+ "scanned_at": "2026-12-07T09:39:44Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
-  "Netherlands · Eerste Divisie",
-  "Sweden · Allsvenskan",
-  "France · Ligue 2",
-  "Slovenia · PrvaLiga",
-  "USA · NCAA, Regular Season"
+  "England · Premier League",
+  "Bolivia · Division Profesional",
+  "USA · NCAA, Regular Season",
+  "USA · NCAA Women, Regular Season",
+  "Uruguay · Primera Division"
  ],
- "stake_fixtures": 25,
- "both_books": 12,
- "markets_compared": 176,
+ "stake_fixtures": 27,
+ "both_books": 15,
+ "markets_compared": 36,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 122,
-  "offline_priced": 50,
-  "self_priced": 4,
+  "stale_compared": 31,
+  "offline_priced": 5,
+  "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
-  "fit_failed": 0,
-  "fit_implausible": 0,
+  "fit_failed": 1,
+  "fit_implausible": 1,
   "book_mismatch": 0
  },
  "by_type": {
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 217,
+ "requests_left_this_month": 215,
  "errors": [],
  "month": {
   "flagged": 6,

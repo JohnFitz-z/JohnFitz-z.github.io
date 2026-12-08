@@ -1,27 +1,27 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-08T11:46:33Z",
+ "scanned_at": "2026-12-08T23:59:18Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
-  "Denmark · Superliga",
-  "Turkiye · Super Lig",
-  "Cyprus · 1st Division",
-  "Poland · Ekstraklasa",
-  "Poland · 1. Liga"
+  "Germany Amateur · Women Bundesliga",
+  "Hungary · NB II",
+  "Bulgaria · Parva Liga",
+  "USA · NCAA, Regular Season",
+  "Brazil · Brasileiro Serie A"
  ],
- "stake_fixtures": 11,
- "both_books": 11,
- "markets_compared": 83,
+ "stake_fixtures": 51,
+ "both_books": 39,
+ "markets_compared": 279,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 60,
-  "offline_priced": 23,
+  "stale_compared": 279,
+  "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
-  "fit_implausible": 1,
+  "fit_implausible": 0,
   "book_mismatch": 0
  },
  "by_type": {
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 211,
+ "requests_left_this_month": 209,
  "errors": [],
  "month": {
   "flagged": 6,

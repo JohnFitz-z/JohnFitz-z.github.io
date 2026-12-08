@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-08T02:53:53Z",
+ "scanned_at": "2026-12-08T11:46:33Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
-  "Oman · Omani League",
-  "USA · NBA",
-  "Spain · LaLiga",
-  "Croatia · HNL",
-  "USA · NCAA, Regular Season"
+  "Denmark · Superliga",
+  "Turkiye · Super Lig",
+  "Cyprus · 1st Division",
+  "Poland · Ekstraklasa",
+  "Poland · 1. Liga"
  ],
- "stake_fixtures": 54,
- "both_books": 32,
- "markets_compared": 436,
+ "stake_fixtures": 11,
+ "both_books": 11,
+ "markets_compared": 83,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 394,
-  "offline_priced": 42,
+  "stale_compared": 60,
+  "offline_priced": 23,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 213,
+ "requests_left_this_month": 211,
  "errors": [],
  "month": {
   "flagged": 6,

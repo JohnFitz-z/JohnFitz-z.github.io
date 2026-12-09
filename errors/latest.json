@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-08T23:59:18Z",
+ "scanned_at": "2026-12-09T12:33:04Z",
  "tournaments": 5,
  "leagues_available": 111,
  "leagues_scanned": [
-  "Germany Amateur · Women Bundesliga",
-  "Hungary · NB II",
-  "Bulgaria · Parva Liga",
-  "USA · NCAA, Regular Season",
-  "Brazil · Brasileiro Serie A"
+  "Italy · Serie C, Group B",
+  "Romania · Superliga",
+  "Portugal · U23 Liga Next Gen",
+  "Italy · Serie C, Group A",
+  "Costa Rica · Primera Division"
  ],
- "stake_fixtures": 51,
- "both_books": 39,
- "markets_compared": 279,
+ "stake_fixtures": 4,
+ "both_books": 4,
+ "markets_compared": 23,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 279,
-  "offline_priced": 0,
+  "stale_compared": 14,
+  "offline_priced": 9,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 209,
+ "requests_left_this_month": 206,
  "errors": [],
  "month": {
   "flagged": 6,

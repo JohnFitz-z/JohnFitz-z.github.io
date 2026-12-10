@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-09T12:33:04Z",
+ "scanned_at": "2026-12-10T04:01:48Z",
  "tournaments": 5,
- "leagues_available": 111,
+ "leagues_available": 81,
  "leagues_scanned": [
-  "Italy · Serie C, Group B",
-  "Romania · Superliga",
-  "Portugal · U23 Liga Next Gen",
-  "Italy · Serie C, Group A",
-  "Costa Rica · Primera Division"
+  "UTR Women · UTR PTT Fort Worth Women 01",
+  "UTR Men · UTR PTT Fort Worth Men 01",
+  "ITF Men · Hamilton",
+  "England Amateur · National League North",
+  "England · Championship"
  ],
- "stake_fixtures": 4,
- "both_books": 4,
- "markets_compared": 23,
+ "stake_fixtures": 12,
+ "both_books": 12,
+ "markets_compared": 393,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 14,
-  "offline_priced": 9,
+  "stale_compared": 283,
+  "offline_priced": 110,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 206,
+ "requests_left_this_month": 196,
  "errors": [],
  "month": {
   "flagged": 6,

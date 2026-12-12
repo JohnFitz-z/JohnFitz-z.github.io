@@ -1,21 +1,21 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-11T16:14:58Z",
+ "scanned_at": "2026-12-12T06:28:33Z",
  "tournaments": 5,
  "leagues_available": 81,
  "leagues_scanned": [
-  "Challenger · ATP Challenger Rio de Janeiro, Brazil Men Singles",
-  "UTR Men · UTR PTT Newport Beach Men 29",
-  "ITF Men · San Diego",
-  "Nicaragua · LBPN",
-  "Challenger · ATP Challenger Nonthaburi 3, Thailand Men Singles"
+  "USA · NCAA, Regular Season",
+  "UTR Men · UTR PTT Phan Thiet Men 04",
+  "UTR Men · UTR PTT Bengaluru Men 04",
+  "UTR Women · UTR PTT Phan Thiet Women 01",
+  "ITF Women · Singapore"
  ],
- "stake_fixtures": 0,
- "both_books": 0,
- "markets_compared": 0,
+ "stake_fixtures": 69,
+ "both_books": 51,
+ "markets_compared": 417,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 0,
+  "stale_compared": 417,
   "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 191,
+ "requests_left_this_month": 189,
  "errors": [],
  "month": {
   "flagged": 6,

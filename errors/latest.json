@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-13T14:18:29Z",
+ "scanned_at": "2026-12-14T04:19:17Z",
  "tournaments": 5,
  "leagues_available": 81,
  "leagues_scanned": [
-  "Portugal · 2. Divisao, Women",
-  "USA · PWHL, Women",
-  "USA · FPHL",
-  "ITF Women · Lima",
-  "ITF Men · Punta Cana"
+  "England · Championship",
+  "ITF Women · Weston",
+  "USA · NCAA Women, Regular Season",
+  "Dominican Republic · LIDOM",
+  "USA · AHL"
  ],
- "stake_fixtures": 0,
- "both_books": 0,
- "markets_compared": 0,
+ "stake_fixtures": 23,
+ "both_books": 23,
+ "markets_compared": 61,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 0,
-  "offline_priced": 0,
+  "stale_compared": 46,
+  "offline_priced": 15,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 185,
+ "requests_left_this_month": 182,
  "errors": [],
  "month": {
   "flagged": 6,

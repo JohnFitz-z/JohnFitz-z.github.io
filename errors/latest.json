@@ -1,21 +1,21 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-15T10:44:04Z",
+ "scanned_at": "2026-12-15T20:08:30Z",
  "tournaments": 5,
  "leagues_available": 81,
  "leagues_scanned": [
-  "USA · NBA",
-  "Canada · OHL",
-  "Botswana · Premier League",
-  "USA · NCAA, Regular Season",
-  "Uruguay · LUB"
+  "England Amateur · Southern League Premier South",
+  "Peru · Liga 2",
+  "England Amateur · Northern Premier League Premier",
+  "Northern Ireland · Premiership",
+  "USA · NCAA, Regular Season"
  ],
- "stake_fixtures": 3,
- "both_books": 2,
- "markets_compared": 39,
+ "stake_fixtures": 52,
+ "both_books": 35,
+ "markets_compared": 318,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 39,
+  "stale_compared": 318,
   "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 177,
+ "requests_left_this_month": 175,
  "errors": [],
  "month": {
   "flagged": 6,

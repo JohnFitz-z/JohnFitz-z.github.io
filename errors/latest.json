@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-15T20:08:30Z",
+ "scanned_at": "2026-12-16T06:26:40Z",
  "tournaments": 5,
  "leagues_available": 81,
  "leagues_scanned": [
-  "England Amateur · Southern League Premier South",
-  "Peru · Liga 2",
-  "England Amateur · Northern Premier League Premier",
-  "Northern Ireland · Premiership",
-  "USA · NCAA, Regular Season"
+  "England · Championship",
+  "USA · NCAA Women, Regular Season",
+  "Dominican Republic · LIDOM",
+  "USA · NCAA, Regular Season",
+  "USA · AHL"
  ],
- "stake_fixtures": 52,
- "both_books": 35,
- "markets_compared": 318,
+ "stake_fixtures": 69,
+ "both_books": 48,
+ "markets_compared": 466,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 318,
-  "offline_priced": 0,
+  "stale_compared": 352,
+  "offline_priced": 114,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 175,
+ "requests_left_this_month": 173,
  "errors": [],
  "month": {
   "flagged": 6,

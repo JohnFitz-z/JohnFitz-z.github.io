@@ -1,54 +1,36 @@
 {
  "stake_fixture": {
-  "fixtureId": "id1100064875917932",
-  "participant1Id": 303734,
-  "participant2Id": 297774,
+  "fixtureId": "id1100064875914676",
+  "participant1Id": 470229,
+  "participant2Id": 299920,
   "sportId": 11,
   "tournamentId": 648,
   "seasonId": 143502,
   "statusId": 0,
   "hasOdds": true,
-  "startTime": "2026-12-16T18:00:00.000Z",
+  "startTime": "2026-12-17T00:00:00.000Z",
   "trueStartTime": null,
   "trueEndTime": null,
-  "updatedAt": "2026-12-16T11:15:49.384Z",
+  "updatedAt": "2026-12-16T12:14:24.943Z",
   "bookmakerOdds": {
    "stake": {
     "bookmakerIsActive": true,
-    "bookmakerFixtureId": "1797444000000-anderson-sc-trojans-newberry-wolves",
-    "fixturePath": "https://stake.com/sports/e/e/e-e/1797444000000-anderson-sc-trojans-newberry-wolves",
+    "bookmakerFixtureId": "1797465600000-daemen-wildcats-salem-wv-tigers",
+    "fixturePath": "https://stake.com/sports/e/e/e-e/1797465600000-daemen-wildcats-salem-wv-tigers",
     "suspended": true,
     "markets": {
-     "11120": {
-      "bookmakerMarketId": "63319dca-6c1b-4f14-9c67-175f883f220f",
+     "11130": {
+      "bookmakerMarketId": "c9ca4d09-9f56-4b57-8a59-abbbea0d1cb1",
       "marketActive": true,
       "outcomes": {
-       "11120": {
+       "11131": {
         "players": {
          "0": {
           "active": false,
           "betslip": null,
-          "bookmakerOutcomeId": "9b998da6-864c-4a80-84f0-648e8d485d30",
-          "bookmakerChangedAt": "2026-12-16T17:31:24.145Z",
-          "changedAt": "2026-12-16T18:00:38.613Z",
-          "limit": null,
-          "playerName": null,
-          "price": 1.88,
-          "priceAmerican": "-114",
-          "priceFractional": "22/25",
-          "mainLine": true,
-          "exchangeMeta": null
-         }
-        }
-       },
-       "11121": {
-        "players": {
-         "0": {
-          "active": false,
-          "betslip": null,
-          "bookmakerOutcomeId": "cd7b1a1f-fb2f-407f-a82b-8ad1e27857fd",
-          "bookmakerChangedAt": "2026-12-16T17:31:24.145Z",
-          "changedAt": "2026-12-16T18:00:38.613Z",
+          "bookmakerOutcomeId": "711b5103-8bc0-4f08-870d-92af3fcba0f8",
+          "bookmakerChangedAt": "2026-12-16T23:30:53.175Z",
+          "changedAt": "2026-12-17T00:00:27.069Z",
           "limit": null,
           "playerName": null,
           "price": 1.89,
@@ -58,26 +40,44 @@
           "exchangeMeta": null
          }
         }
-       }
-      }
-     },
-     "111": {
-      "bookmakerMarketId": "00503b91-3449-454c-bc4b-247ba807730b",
-      "marketActive": true,
-      "outcomes": {
-       "112": {
+       },
+       "11130": {
         "players": {
          "0": {
           "active": false,
           "betslip": null,
-          "bookmakerOutcomeId": "31da4340-c6b5-4a24-943e-ec9a5c0c0e0d",
-          "bookmakerChangedAt": "2026-12-16T17:31:24.145Z",
-          "changedAt": "2026-12-16T18:00:38.613Z",
+          "bookmakerOutcomeId": "53241b59-7a0d-4384-9fcf-c94c44f4c11a",
+          "bookmakerChangedAt": "2026-12-16T23:30:53.175Z",
+          "changedAt": "2026-12-17T00:00:27.069Z",
           "limit": null,
           "playerName": null,
-          "price": 3.3,
-          "priceAmerican": "230",
-          "priceFractional": "23/10",
+          "price": 1.88,
+          "priceAmerican": "-114",
+          "priceFractional": "22/25",
+          "mainLine": true,
+          "exchangeMeta": null
+         }
+        }
+       }
+      }
+     },
+     "111": {
+      "bookmakerMarketId": "f7369501-978e-4ae0-9c22-376ee4793299",
+      "marketActive": true,
+      "outcomes": {
+       "111": {
+        "players": {
+         "0": {
+          "active": false,
+          "betslip": null,
+          "bookmakerOutcomeId": "1b7862f5-5adb-4aa7-aebf-8d2a1dfdfd13",
+          "bookmakerChangedAt": "2026-12-16T23:30:53.175Z",
+          "changedAt": "2026-12-17T00:00:27.069Z",
+          "limit": null,
+          "playerName": null,
+          "price": 1.03,
+          "priceAmerican": "-3333",
+          "priceFractional": "3/100",
           "mainLine": true,
           "exchangeMeta": null
          }

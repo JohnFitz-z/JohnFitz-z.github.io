@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-16T21:38:02Z",
+ "scanned_at": "2026-12-17T02:12:35Z",
  "tournaments": 5,
  "leagues_available": 81,
  "leagues_scanned": [
   "USA · NCAA, Regular Season",
-  "USA · NBA",
-  "Canada · OHL",
-  "USA · NCAA Women, Regular Season",
-  "Botswana · Premier League"
+  "England Amateur · Southern League Premier South",
+  "England · Championship",
+  "USA · NCAA, Regular Season",
+  "Uruguay · LUB"
  ],
- "stake_fixtures": 93,
- "both_books": 60,
- "markets_compared": 1051,
+ "stake_fixtures": 47,
+ "both_books": 16,
+ "markets_compared": 432,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 1051,
-  "offline_priced": 0,
+  "stale_compared": 324,
+  "offline_priced": 108,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -25,45 +25,17 @@
   "book_mismatch": 0
  },
  "by_type": {
-  "stale": 1,
+  "stale": 0,
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 169,
- "errors": [
-  {
-   "fixture_id": "id1100064873507774",
-   "tournament_id": 648,
-   "sport": "basketball",
-   "league": "NCAA, Regular Season",
-   "country": "USA",
-   "start_time": "2026-12-17T01:00:00Z",
-   "stake_link": "https://stake.com/sports/e/e/e-e/1797469200000-louisiana-ragin-cajuns-louisiana-monroe-warhawks",
-   "home": "Louisiana Ragin Cajuns",
-   "away": "Louisiana Monroe Warhawks",
-   "id": "id1100064873507774:1174:1175",
-   "market_id": "1174",
-   "outcome_id": "1175",
-   "market": "Over Under (incl. overtime)",
-   "outcome": "Under",
-   "stake_price": 1.92,
-   "type": "stale",
-   "why": "Stake pays more than Pinnacle's fair price for the same bet.",
-   "ev": 0.0386,
-   "fair_prob": 0.5409,
-   "fair_odds": 1.849,
-   "take_at": 1.88,
-   "units": 1.0,
-   "pinnacle_price": 1.769,
-   "pinnacle_margin": 0.0507,
-   "pinnacle_limit": 1462.0
-  }
- ],
+ "requests_left_this_month": 166,
+ "errors": [],
  "month": {
   "flagged": 7,
-  "closed": 6,
+  "closed": 7,
   "avg_ev": 0.0533,
-  "avg_clv": 0.0476,
-  "beat_close": 6
+  "avg_clv": 0.0463,
+  "beat_close": 7
  }
 }

@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-17T18:18:22Z",
+ "scanned_at": "2026-12-17T22:43:16Z",
  "tournaments": 5,
  "leagues_available": 81,
  "leagues_scanned": [
   "USA · NCAA, Regular Season",
-  "Peru · Liga 1",
-  "USA · NCAA Women, Regular Season",
-  "USA · NHL",
-  "Peru · Liga 2"
+  "England Amateur · Northern Premier League Premier",
+  "Colombia · Liga DIMAYOR",
+  "England · Championship",
+  "USA · NBA"
  ],
- "stake_fixtures": 71,
- "both_books": 22,
- "markets_compared": 302,
+ "stake_fixtures": 67,
+ "both_books": 29,
+ "markets_compared": 722,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 302,
-  "offline_priced": 0,
+  "stale_compared": 608,
+  "offline_priced": 114,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 162,
+ "requests_left_this_month": 160,
  "errors": [],
  "month": {
   "flagged": 7,

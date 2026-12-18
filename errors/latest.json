@@ -1,27 +1,27 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-18T18:01:51Z",
+ "scanned_at": "2026-12-18T22:41:20Z",
  "tournaments": 5,
  "leagues_available": 81,
  "leagues_scanned": [
   "USA · NCAA, Regular Season",
-  "Botswana · Premier League",
-  "USA · AHL",
-  "Dominican Republic · LIDOM",
-  "USA · NCAA, Regular Season"
+  "Northern Ireland · Premiership",
+  "Uruguay · LUB",
+  "USA · NHL",
+  "Peru · Liga 1"
  ],
- "stake_fixtures": 75,
- "both_books": 45,
- "markets_compared": 138,
+ "stake_fixtures": 69,
+ "both_books": 43,
+ "markets_compared": 397,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 138,
-  "offline_priced": 0,
+  "stale_compared": 362,
+  "offline_priced": 35,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
-  "fit_implausible": 0,
+  "fit_implausible": 1,
   "book_mismatch": 0
  },
  "by_type": {
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 156,
+ "requests_left_this_month": 154,
  "errors": [],
  "month": {
   "flagged": 7,

@@ -1,26 +1,26 @@
 {
  "stake_fixture": {
-  "fixtureId": "id1100064876124240",
-  "participant1Id": 469741,
-  "participant2Id": 386426,
+  "fixtureId": "id1100064875918070",
+  "participant1Id": 420391,
+  "participant2Id": 420387,
   "sportId": 11,
   "tournamentId": 648,
-  "seasonId": null,
+  "seasonId": 143502,
   "statusId": 0,
   "hasOdds": true,
-  "startTime": "2026-12-18T17:00:00.000Z",
+  "startTime": "2026-12-18T20:30:00.000Z",
   "trueStartTime": null,
   "trueEndTime": null,
-  "updatedAt": "2026-12-04T18:02:39.817Z",
+  "updatedAt": "2026-12-04T21:17:04.169Z",
   "bookmakerOdds": {
    "stake": {
     "bookmakerIsActive": true,
-    "bookmakerFixtureId": "1797613200000-rollins-tars-simon-fraser-red-leafs",
-    "fixturePath": "https://stake.com/sports/e/e/e-e/1797613200000-rollins-tars-simon-fraser-red-leafs",
+    "bookmakerFixtureId": "1797625800000-saint-anselm-hawks-thomas-jefferson-rams",
+    "fixturePath": "https://stake.com/sports/e/e/e-e/1797625800000-saint-anselm-hawks-thomas-jefferson-rams",
     "suspended": true,
     "markets": {
      "111": {
-      "bookmakerMarketId": "ed833bc8-b137-40cd-b344-31a23fa261cc",
+      "bookmakerMarketId": "090992ee-9610-4b31-803c-569751d1ac36",
       "marketActive": true,
       "outcomes": {
        "111": {
@@ -28,14 +28,14 @@
          "0": {
           "active": false,
           "betslip": null,
-          "bookmakerOutcomeId": "414f8ac5-781b-475c-8921-8a3d4408854b",
-          "bookmakerChangedAt": "2026-12-18T16:32:18.073Z",
-          "changedAt": "2026-12-18T17:00:22.694Z",
+          "bookmakerOutcomeId": "fd105a53-0837-4e60-ac69-b33cfcf74088",
+          "bookmakerChangedAt": "2026-12-18T20:03:01.329Z",
+          "changedAt": "2026-12-18T20:30:28.881Z",
           "limit": null,
           "playerName": null,
-          "price": 1.25,
-          "priceAmerican": "-400",
-          "priceFractional": "1/4",
+          "price": 1.36,
+          "priceAmerican": "-278",
+          "priceFractional": "9/25",
           "mainLine": true,
           "exchangeMeta": null
          }

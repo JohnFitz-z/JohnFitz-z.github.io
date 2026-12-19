@@ -1,26 +1,26 @@
 {
  "stake_fixture": {
-  "fixtureId": "id1100064875918070",
-  "participant1Id": 420391,
-  "participant2Id": 420387,
+  "fixtureId": "id1100064875922706",
+  "participant1Id": 297802,
+  "participant2Id": 303726,
   "sportId": 11,
   "tournamentId": 648,
   "seasonId": 143502,
   "statusId": 0,
   "hasOdds": true,
-  "startTime": "2026-12-18T20:30:00.000Z",
+  "startTime": "2026-12-19T03:30:00.000Z",
   "trueStartTime": null,
   "trueEndTime": null,
-  "updatedAt": "2026-12-04T21:17:04.169Z",
+  "updatedAt": "2026-12-05T06:16:03.974Z",
   "bookmakerOdds": {
    "stake": {
     "bookmakerIsActive": true,
-    "bookmakerFixtureId": "1797625800000-saint-anselm-hawks-thomas-jefferson-rams",
-    "fixturePath": "https://stake.com/sports/e/e/e-e/1797625800000-saint-anselm-hawks-thomas-jefferson-rams",
+    "bookmakerFixtureId": "1797651000000-cal-state-los-angeles-golden-eagles-cal-state-east-bay-pioneers",
+    "fixturePath": "https://stake.com/sports/e/e/e-e/1797651000000-cal-state-los-angeles-golden-eagles-cal-state-east-bay-pioneers",
     "suspended": true,
     "markets": {
      "111": {
-      "bookmakerMarketId": "090992ee-9610-4b31-803c-569751d1ac36",
+      "bookmakerMarketId": "5a5e53ff-71d3-42e8-9262-e34af1ce800c",
       "marketActive": true,
       "outcomes": {
        "111": {
@@ -28,9 +28,27 @@
          "0": {
           "active": false,
           "betslip": null,
-          "bookmakerOutcomeId": "fd105a53-0837-4e60-ac69-b33cfcf74088",
-          "bookmakerChangedAt": "2026-12-18T20:03:01.329Z",
-          "changedAt": "2026-12-18T20:30:28.881Z",
+          "bookmakerOutcomeId": "4029d876-de8a-4727-abbf-6e3da075661c",
+          "bookmakerChangedAt": "2026-12-19T03:04:00.936Z",
+          "changedAt": "2026-12-19T03:30:09.198Z",
+          "limit": null,
+          "playerName": null,
+          "price": 2.8,
+          "priceAmerican": "180",
+          "priceFractional": "9/5",
+          "mainLine": true,
+          "exchangeMeta": null
+         }
+        }
+       },
+       "112": {
+        "players": {
+         "0": {
+          "active": false,
+          "betslip": null,
+          "bookmakerOutcomeId": "885a2a10-fa65-4e73-bccf-b0c9eeed9891",
+          "bookmakerChangedAt": "2026-12-19T03:04:00.936Z",
+          "changedAt": "2026-12-19T03:30:09.198Z",
           "limit": null,
           "playerName": null,
           "price": 1.36,

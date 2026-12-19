@@ -1,27 +1,27 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-18T22:41:20Z",
+ "scanned_at": "2026-12-19T06:01:28Z",
  "tournaments": 5,
  "leagues_available": 81,
  "leagues_scanned": [
   "USA · NCAA, Regular Season",
-  "Northern Ireland · Premiership",
-  "Uruguay · LUB",
-  "USA · NHL",
-  "Peru · Liga 1"
+  "England · Championship",
+  "USA · NCAA Women, Regular Season",
+  "USA · NBA",
+  "ITF Women · Mogi Das Cruzes"
  ],
- "stake_fixtures": 69,
- "both_books": 43,
- "markets_compared": 397,
+ "stake_fixtures": 71,
+ "both_books": 39,
+ "markets_compared": 680,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 362,
-  "offline_priced": 35,
+  "stale_compared": 529,
+  "offline_priced": 151,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
-  "fit_implausible": 1,
+  "fit_implausible": 0,
   "book_mismatch": 0
  },
  "by_type": {
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 154,
+ "requests_left_this_month": 152,
  "errors": [],
  "month": {
   "flagged": 7,

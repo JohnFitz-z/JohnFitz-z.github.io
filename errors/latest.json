@@ -1,27 +1,27 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-20T00:43:09Z",
+ "scanned_at": "2026-12-20T06:00:23Z",
  "tournaments": 5,
- "leagues_available": 81,
+ "leagues_available": 196,
  "leagues_scanned": [
-  "USA · NCAA, Regular Season",
-  "Dominican Republic · LIDOM",
-  "Peru · Liga 1",
-  "England · Championship",
-  "Botswana · Premier League"
+  "UTR Men · UTR PTT Boca Raton Men 08",
+  "France · Coupe de France",
+  "UTR Men · UTR PTT Melbourne Men 07",
+  "UTR Men · UTR PTT Carvoeiro Men 11",
+  "UTR Men · UTR PTT Nashville Men 03"
  ],
- "stake_fixtures": 76,
- "both_books": 21,
- "markets_compared": 52,
+ "stake_fixtures": 11,
+ "both_books": 10,
+ "markets_compared": 158,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 52,
-  "offline_priced": 0,
+  "stale_compared": 42,
+  "offline_priced": 116,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
-  "fit_implausible": 0,
+  "fit_implausible": 3,
   "book_mismatch": 0
  },
  "by_type": {
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 145,
+ "requests_left_this_month": 137,
  "errors": [],
  "month": {
   "flagged": 7,

@@ -1,27 +1,27 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-20T06:00:23Z",
+ "scanned_at": "2026-12-20T17:40:04Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "UTR Men · UTR PTT Boca Raton Men 08",
-  "France · Coupe de France",
-  "UTR Men · UTR PTT Melbourne Men 07",
-  "UTR Men · UTR PTT Carvoeiro Men 11",
-  "UTR Men · UTR PTT Nashville Men 03"
+  "UTR Men · UTR PTT Newport Beach Men 30",
+  "UTR Women · UTR PTT Nashville Women 02",
+  "UTR Women · UTR PTT Newport Beach Women 30",
+  "Wales · Cymru Premier",
+  "Germany Amateur · Oberliga Niederrhein"
  ],
- "stake_fixtures": 11,
- "both_books": 10,
- "markets_compared": 158,
+ "stake_fixtures": 0,
+ "both_books": 0,
+ "markets_compared": 0,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 42,
-  "offline_priced": 116,
+  "stale_compared": 0,
+  "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
-  "fit_implausible": 3,
+  "fit_implausible": 0,
   "book_mismatch": 0
  },
  "by_type": {
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 137,
+ "requests_left_this_month": 136,
  "errors": [],
  "month": {
   "flagged": 7,

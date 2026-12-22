@@ -1,21 +1,21 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-22T03:13:37Z",
+ "scanned_at": "2026-12-22T07:27:07Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "Germany · Pro A",
-  "Finland · 1. Division B",
-  "Austria · U20i League",
-  "UTR Men · UTR PTT Phan Thiet Men 05",
-  "UTR Women · UTR PTT Phan Thiet Women 02"
+  "UTR Women · UTR PTT Carvoeiro Women 11",
+  "ITF Men · Lima",
+  "USA · NCAA Division I, FBS Post Season",
+  "Belgium · Challenger Pro League",
+  "Germany · 2. Bundesliga"
  ],
- "stake_fixtures": 0,
- "both_books": 0,
- "markets_compared": 0,
+ "stake_fixtures": 29,
+ "both_books": 28,
+ "markets_compared": 134,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 0,
+  "stale_compared": 134,
   "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 132,
+ "requests_left_this_month": 129,
  "errors": [],
  "month": {
   "flagged": 7,

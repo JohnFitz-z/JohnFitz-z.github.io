@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-23T06:59:27Z",
+ "scanned_at": "2026-12-23T19:31:08Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "USA · NCAA, Regular Season",
-  "Challenger · ATP Challenger La Paz 2, Bolivia Men Doubles",
-  "ITF Women · Tauranga",
-  "ITF Men · Tauranga",
-  "England · League One"
+  "Germany · Bundesliga",
+  "Netherlands · Eredivisie",
+  "Belgium · Pro League",
+  "Scotland · Championship",
+  "Portugal · Liga Portugal 2"
  ],
- "stake_fixtures": 33,
- "both_books": 16,
- "markets_compared": 254,
+ "stake_fixtures": 14,
+ "both_books": 14,
+ "markets_compared": 300,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 88,
-  "offline_priced": 166,
+  "stale_compared": 161,
+  "offline_priced": 139,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 124,
+ "requests_left_this_month": 122,
  "errors": [],
  "month": {
   "flagged": 7,

@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-23T19:31:08Z",
+ "scanned_at": "2026-12-24T02:23:17Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "Germany · Bundesliga",
-  "Netherlands · Eredivisie",
-  "Belgium · Pro League",
-  "Scotland · Championship",
-  "Portugal · Liga Portugal 2"
+  "France · Coupe de France",
+  "Germany · 3. Liga",
+  "International Clubs · CAF Confederations Cup",
+  "France · Premiere Ligue, Women",
+  "Belgium · Super League, Women"
  ],
- "stake_fixtures": 14,
- "both_books": 14,
- "markets_compared": 300,
+ "stake_fixtures": 0,
+ "both_books": 0,
+ "markets_compared": 0,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 161,
-  "offline_priced": 139,
+  "stale_compared": 0,
+  "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 122,
+ "requests_left_this_month": 121,
  "errors": [],
  "month": {
   "flagged": 7,

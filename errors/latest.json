@@ -1,21 +1,21 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-25T07:32:00Z",
+ "scanned_at": "2026-12-25T19:15:43Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "Germany · Pro B",
-  "Montenegro · I B MCKL",
-  "Brazil · Liga Ouro",
-  "Slovenia · 2. SKL",
-  "Finland · Auroraliiga"
+  "Challenger · ATP Challenger Blumenau, Brazil Men Doubles",
+  "USA · NBA",
+  "Switzerland · National League",
+  "USA · NCAA Women, Regular Season",
+  "USA · AHL"
  ],
- "stake_fixtures": 0,
- "both_books": 0,
- "markets_compared": 0,
+ "stake_fixtures": 15,
+ "both_books": 15,
+ "markets_compared": 172,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 0,
+  "stale_compared": 172,
   "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 115,
+ "requests_left_this_month": 112,
  "errors": [],
  "month": {
   "flagged": 7,

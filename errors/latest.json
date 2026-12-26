@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-26T07:06:36Z",
+ "scanned_at": "2026-12-26T17:58:57Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "USA · NCAA Division I, FBS Post Season",
-  "Sweden · SBL",
-  "Netherlands · Eerste Divisie",
-  "Italy · Serie A",
-  "International · Euroleague"
+  "Slovakia · SHL",
+  "Canada · OHL",
+  "ITF Women · Mogi Das Cruzes",
+  "Morocco · Botola Pro D1",
+  "Poland · Polska Hokej Liga"
  ],
- "stake_fixtures": 40,
- "both_books": 29,
- "markets_compared": 153,
+ "stake_fixtures": 3,
+ "both_books": 3,
+ "markets_compared": 17,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 153,
-  "offline_priced": 0,
+  "stale_compared": 8,
+  "offline_priced": 9,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 107,
+ "requests_left_this_month": 105,
  "errors": [],
  "month": {
   "flagged": 7,

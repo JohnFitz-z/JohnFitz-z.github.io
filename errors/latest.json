@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-26T22:41:55Z",
+ "scanned_at": "2026-12-27T06:58:00Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "England · Elite League",
-  "Sweden · SDHL",
-  "USA · NHL",
-  "Argentina · LNB",
-  "Italy · Serie C, Group B"
+  "England · League One",
+  "Russia · KHL",
+  "Kuwait · Premier League",
+  "France · Coupe de France",
+  "Dominican Republic · LIDOM"
  ],
- "stake_fixtures": 20,
- "both_books": 17,
- "markets_compared": 260,
+ "stake_fixtures": 37,
+ "both_books": 22,
+ "markets_compared": 413,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 260,
-  "offline_priced": 0,
+  "stale_compared": 297,
+  "offline_priced": 116,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 103,
+ "requests_left_this_month": 101,
  "errors": [],
  "month": {
   "flagged": 7,

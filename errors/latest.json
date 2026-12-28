@@ -1,23 +1,23 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-28T07:54:43Z",
+ "scanned_at": "2026-12-28T23:17:57Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "USA · NCAA, Regular Season",
-  "France · LNB Elite",
-  "Botswana · Premier League",
-  "USA · NCAA, Regular Season",
-  "England · Championship"
+  "Germany · BBL",
+  "USA · NBA",
+  "USA · NCAA Women, Regular Season",
+  "USA · AHL",
+  "Switzerland · National League"
  ],
- "stake_fixtures": 39,
- "both_books": 17,
- "markets_compared": 750,
+ "stake_fixtures": 23,
+ "both_books": 19,
+ "markets_compared": 212,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 354,
-  "offline_priced": 118,
-  "self_priced": 278,
+  "stale_compared": 212,
+  "offline_priced": 0,
+  "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 96,
+ "requests_left_this_month": 94,
  "errors": [],
  "month": {
   "flagged": 7,

@@ -1,23 +1,23 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-27T22:49:36Z",
+ "scanned_at": "2026-12-28T07:54:43Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "Mexico · Liga MX, Women",
-  "Uruguay · LUB",
-  "Germany Amateur · Women Bundesliga",
-  "Romania · Superliga",
-  "England Amateur · Southern League Premier South"
+  "USA · NCAA, Regular Season",
+  "France · LNB Elite",
+  "Botswana · Premier League",
+  "USA · NCAA, Regular Season",
+  "England · Championship"
  ],
- "stake_fixtures": 0,
- "both_books": 0,
- "markets_compared": 0,
+ "stake_fixtures": 39,
+ "both_books": 17,
+ "markets_compared": 750,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 0,
-  "offline_priced": 0,
-  "self_priced": 0,
+  "stale_compared": 354,
+  "offline_priced": 118,
+  "self_priced": 278,
   "palpable_skipped": 0,
   "steam": 0,
   "fit_failed": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 98,
+ "requests_left_this_month": 96,
  "errors": [],
  "month": {
   "flagged": 7,

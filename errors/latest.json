@@ -1,21 +1,21 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-28T23:17:57Z",
+ "scanned_at": "2026-12-29T07:59:47Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "Germany · BBL",
-  "USA · NBA",
-  "USA · NCAA Women, Regular Season",
-  "USA · AHL",
-  "Switzerland · National League"
+  "Germany · DEL",
+  "Italy · Serie C, Group C",
+  "England Amateur · U21 Premier League 2",
+  "Czechia · Extraliga",
+  "USA · MLS"
  ],
- "stake_fixtures": 23,
- "both_books": 19,
- "markets_compared": 212,
+ "stake_fixtures": 13,
+ "both_books": 13,
+ "markets_compared": 31,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 212,
+  "stale_compared": 31,
   "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 94,
+ "requests_left_this_month": 92,
  "errors": [],
  "month": {
   "flagged": 7,

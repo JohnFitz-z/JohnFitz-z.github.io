@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-29T07:59:47Z",
+ "scanned_at": "2026-12-29T20:42:25Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "Germany · DEL",
-  "Italy · Serie C, Group C",
-  "England Amateur · U21 Premier League 2",
-  "Czechia · Extraliga",
-  "USA · MLS"
+  "Netherlands · Eerste Divisie",
+  "Italy · Serie A",
+  "USA · NCAA Division I, FBS Post Season",
+  "Sweden · SBL",
+  "International · Euroleague"
  ],
- "stake_fixtures": 13,
- "both_books": 13,
- "markets_compared": 31,
+ "stake_fixtures": 37,
+ "both_books": 37,
+ "markets_compared": 307,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 31,
-  "offline_priced": 0,
+  "stale_compared": 254,
+  "offline_priced": 53,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 92,
+ "requests_left_this_month": 89,
  "errors": [],
  "month": {
   "flagged": 7,

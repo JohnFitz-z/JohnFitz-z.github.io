@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-30T02:35:16Z",
+ "scanned_at": "2026-12-30T07:46:31Z",
  "tournaments": 5,
- "leagues_available": 196,
+ "leagues_available": 108,
  "leagues_scanned": [
-  "Slovakia · SHL",
-  "Canada · OHL",
-  "ITF Women · Mogi Das Cruzes",
-  "Portugal · U23 Liga Next Gen",
-  "USA · NCAA, Regular Season"
+  "UTR Men · UTR Newport Beach M01",
+  "England · League Two",
+  "UTR Women · UTR Boca Raton W01",
+  "USA · NBA G League",
+  "ITF Men · Bali"
  ],
- "stake_fixtures": 41,
- "both_books": 23,
- "markets_compared": 90,
+ "stake_fixtures": 13,
+ "both_books": 13,
+ "markets_compared": 200,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 90,
-  "offline_priced": 0,
+  "stale_compared": 130,
+  "offline_priced": 70,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 87,
+ "requests_left_this_month": 78,
  "errors": [],
  "month": {
   "flagged": 7,

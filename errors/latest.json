@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-29T20:42:25Z",
+ "scanned_at": "2026-12-30T02:35:16Z",
  "tournaments": 5,
  "leagues_available": 196,
  "leagues_scanned": [
-  "Netherlands · Eerste Divisie",
-  "Italy · Serie A",
-  "USA · NCAA Division I, FBS Post Season",
-  "Sweden · SBL",
-  "International · Euroleague"
+  "Slovakia · SHL",
+  "Canada · OHL",
+  "ITF Women · Mogi Das Cruzes",
+  "Portugal · U23 Liga Next Gen",
+  "USA · NCAA, Regular Season"
  ],
- "stake_fixtures": 37,
- "both_books": 37,
- "markets_compared": 307,
+ "stake_fixtures": 41,
+ "both_books": 23,
+ "markets_compared": 90,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 254,
-  "offline_priced": 53,
+  "stale_compared": 90,
+  "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 89,
+ "requests_left_this_month": 87,
  "errors": [],
  "month": {
   "flagged": 7,

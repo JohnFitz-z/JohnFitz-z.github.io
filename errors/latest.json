@@ -1,21 +1,21 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-31T07:49:09Z",
+ "scanned_at": "2026-12-31T20:28:44Z",
  "tournaments": 5,
  "leagues_available": 108,
  "leagues_scanned": [
-  "United Arab Emirates · U19 League",
-  "International · U20 World Championship",
-  "Germany · 1. DBBL",
-  "Portugal · LPB",
-  "Latvia · Latvian Cup"
+  "China · NBL",
+  "Jordan · Jordan League",
+  "Gambia · Division One",
+  "China · CBA",
+  "International · Spengler Cup"
  ],
- "stake_fixtures": 4,
- "both_books": 4,
- "markets_compared": 8,
+ "stake_fixtures": 6,
+ "both_books": 6,
+ "markets_compared": 22,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 8,
+  "stale_compared": 22,
   "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 74,
+ "requests_left_this_month": 71,
  "errors": [],
  "month": {
   "flagged": 7,

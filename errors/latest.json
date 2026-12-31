@@ -1,21 +1,21 @@
 {
  "status": "ok",
- "scanned_at": "2026-12-31T02:25:14Z",
+ "scanned_at": "2026-12-31T07:49:09Z",
  "tournaments": 5,
  "leagues_available": 108,
  "leagues_scanned": [
-  "UTR Men · UTR PTT Arnhem Men 01",
-  "UTR Women · UTR PTT Arnhem Women 01",
-  "UTR Men · UTR PTT Philadelphia Men 01",
-  "Poland · Basket Liga, Women",
-  "Israel · National League"
+  "United Arab Emirates · U19 League",
+  "International · U20 World Championship",
+  "Germany · 1. DBBL",
+  "Portugal · LPB",
+  "Latvia · Latvian Cup"
  ],
- "stake_fixtures": 0,
- "both_books": 0,
- "markets_compared": 0,
+ "stake_fixtures": 4,
+ "both_books": 4,
+ "markets_compared": 8,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 0,
+  "stale_compared": 8,
   "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 76,
+ "requests_left_this_month": 74,
  "errors": [],
  "month": {
   "flagged": 7,

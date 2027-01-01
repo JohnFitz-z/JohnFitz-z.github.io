@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2027-01-01T07:59:34Z",
+ "scanned_at": "2027-01-01T20:47:02Z",
  "tournaments": 5,
  "leagues_available": 108,
  "leagues_scanned": [
-  "Australia · A-League",
-  "Australia · NBL",
-  "Republic of Korea · KBL",
-  "Portugal · Campeonato Nacional Liga Feminina",
-  "Italy · Supercoppa, Women"
+  "USA · NCAA Women, Regular Season",
+  "Montenegro · I A MCKL",
+  "Poland · Poland Cup",
+  "England · Championship",
+  "USA · NCAA, Regular Season"
  ],
- "stake_fixtures": 7,
- "both_books": 5,
- "markets_compared": 152,
+ "stake_fixtures": 50,
+ "both_books": 7,
+ "markets_compared": 2,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 123,
-  "offline_priced": 29,
+  "stale_compared": 2,
+  "offline_priced": 0,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,13 +29,13 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 246,
+ "requests_left_this_month": 244,
  "errors": [],
  "month": {
   "flagged": 1,
-  "closed": 0,
+  "closed": 1,
   "avg_ev": 0.0573,
-  "avg_clv": null,
-  "beat_close": 0
+  "avg_clv": 0.0573,
+  "beat_close": 1
  }
 }

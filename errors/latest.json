@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2027-01-02T02:35:32Z",
+ "scanned_at": "2027-01-02T07:38:14Z",
  "tournaments": 5,
  "leagues_available": 108,
  "leagues_scanned": [
-  "USA · NBA",
-  "Israel · Premier League",
-  "Russia · KHL",
-  "USA · AHL",
-  "Northern Ireland · Premiership"
+  "Germany · DEL",
+  "USA · NHL",
+  "USA · NCAA, Regular Season",
+  "Portugal · Liga Portugal",
+  "Germany · BBL"
  ],
- "stake_fixtures": 43,
- "both_books": 42,
- "markets_compared": 398,
+ "stake_fixtures": 41,
+ "both_books": 31,
+ "markets_compared": 485,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 318,
-  "offline_priced": 80,
+  "stale_compared": 445,
+  "offline_priced": 40,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 241,
+ "requests_left_this_month": 238,
  "errors": [],
  "month": {
   "flagged": 1,

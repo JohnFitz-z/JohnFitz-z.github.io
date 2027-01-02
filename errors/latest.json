@@ -1,22 +1,22 @@
 {
  "status": "ok",
- "scanned_at": "2027-01-01T20:47:02Z",
+ "scanned_at": "2027-01-02T02:35:32Z",
  "tournaments": 5,
  "leagues_available": 108,
  "leagues_scanned": [
-  "USA · NCAA Women, Regular Season",
-  "Montenegro · I A MCKL",
-  "Poland · Poland Cup",
-  "England · Championship",
-  "USA · NCAA, Regular Season"
+  "USA · NBA",
+  "Israel · Premier League",
+  "Russia · KHL",
+  "USA · AHL",
+  "Northern Ireland · Premiership"
  ],
- "stake_fixtures": 50,
- "both_books": 7,
- "markets_compared": 2,
+ "stake_fixtures": 43,
+ "both_books": 42,
+ "markets_compared": 398,
  "min_ev": 0.03,
  "detectors": {
-  "stale_compared": 2,
-  "offline_priced": 0,
+  "stale_compared": 318,
+  "offline_priced": 80,
   "self_priced": 0,
   "palpable_skipped": 0,
   "steam": 0,
@@ -29,7 +29,7 @@
   "offline": 0,
   "self": 0
  },
- "requests_left_this_month": 244,
+ "requests_left_this_month": 241,
  "errors": [],
  "month": {
   "flagged": 1,
